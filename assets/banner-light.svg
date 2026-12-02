@@ -1,0 +1,96 @@
+<svg width="860" height="210" viewBox="0 0 860 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fusenning119 GitHub Profile Banner">
+  <defs>
+    <pattern id="dotGridLight" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="glowLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5C00" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FF5C00" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif; }
+      .mono { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 36; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .live-dot { animation: pulse 2.4s ease-in-out infinite; }
+      .flow-line { stroke-dasharray: 4 5; animation: flow 2.2s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="0.75" y="0.75" width="858.5" height="208.5" rx="12" fill="url(#bgLight)" stroke="#D0D7DE" stroke-width="1.2"/>
+  <rect x="1" y="1" width="858" height="208" rx="12" fill="url(#dotGridLight)"/>
+
+  <!-- Subtle glow behind gateway node -->
+  <circle cx="688" cy="106" r="72" fill="url(#glowLight)"/>
+
+  <!-- Left Content -->
+  <g transform="translate(36, 36)">
+    <circle cx="5" cy="5" r="3.6" fill="#1A7F37" class="live-dot"/>
+    <text x="16" y="9" class="mono" font-size="11.5" fill="#57606A">~/fusenning119</text>
+    <text x="124" y="9" class="mono" font-size="11" fill="#D0D7DE">·</text>
+    <text x="137" y="9" class="mono" font-size="11" fill="#0969DA">Apache ShenYu Contributor</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="36" y="96" class="sans" font-size="31" font-weight="700" fill="#111827" letter-spacing="-0.4">Hi, I'm Fusen</text>
+  <text x="234" y="95" class="sans" font-size="16" font-weight="500" fill="#6B7280">宁福森</text>
+
+  <!-- Role Subtitle -->
+  <text x="36" y="128" class="mono" font-size="12.5" fill="#374151">Backend · AI Infra · Distributed Systems</text>
+
+  <!-- Signature Craft Line -->
+  <text x="36" y="160" class="sans" font-size="13" fill="#4B5563">把复杂链路写简单，把边界条件守牢。</text>
+
+  <!-- Bottom Micro Tags -->
+  <text x="36" y="186" class="mono" font-size="10.5" fill="#6E7781">Java / Spring WebFlux / MCP / AI Proxy / Redis / Distributed Timer</text>
+
+  <!-- Right Minimalist Architecture Schematic -->
+  <g transform="translate(546, 30)">
+    <rect x="0" y="0" width="278" height="150" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="14" y="21" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.6">REQUEST PIPELINE</text>
+    <circle cx="252" cy="17" r="2.5" fill="#CBD5E1"/>
+    <circle cx="262" cy="17" r="2.5" fill="#CBD5E1"/>
+
+    <!-- Connecting Flow Lines -->
+    <path d="M 64 78 L 116 78" stroke="#0969DA" stroke-opacity="0.55" stroke-width="1.5" class="flow-line"/>
+    <path d="M 164 70 C 184 70, 188 56, 206 56" stroke="#EA580C" stroke-opacity="0.75" stroke-width="1.5" class="flow-line"/>
+    <path d="M 164 86 C 184 86, 188 100, 206 100" stroke="#1A7F37" stroke-opacity="0.65" stroke-width="1.5" class="flow-line"/>
+
+    <!-- Left Node: Client -->
+    <rect x="16" y="61" width="48" height="34" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="40" y="81" text-anchor="middle" class="mono" font-size="9.5" fill="#1E293B">Client</text>
+
+    <!-- Center Node: AI Gateway -->
+    <rect x="116" y="53" width="48" height="50" rx="8" fill="#FFF7ED" stroke="#FF5C00" stroke-opacity="0.65" stroke-width="1.2"/>
+    <g transform="translate(131.5, 62) scale(0.135)">
+      <path d="M73.9973 35.0579C54.1616 69.8286 42.9756 83.2381 35.8964 77.1848C30.9901 72.9896 47.7987 41.7206 58.7276 21.3898C62.1781 14.9707 65.0426 9.64207 66.4524 6.60013C66.7845 5.88338 66.1105 5.51842 65.5618 6.11847C40.0106 34.0615 -21.3347 135.895 7.5775 162.983C8.93141 164.252 11.0512 163.631 11.7989 161.933L33.1473 113.459C34.035 111.443 36.5449 110.432 38.7533 111.201L48.8546 114.714C51.063 115.483 52.1337 117.739 51.246 119.755L31.2362 165.189C30.3407 167.223 31.8971 169.466 34.0878 169.095C74.8305 162.188 98.0507 93.0493 117.5 36.5C124 14.5 124 14.5 128 0C119.318 15.677 82.7367 82.7294 70.4985 81.4891C61.0082 80.5273 63.8387 71.85 70.8524 50.3486C72.2789 45.9755 73.8785 41.072 75.5826 35.595C75.865 34.6874 74.4765 34.218 73.9973 35.0579Z" fill="#FF5C00"/>
+    </g>
+    <text x="140" y="96" text-anchor="middle" class="mono" font-size="8.2" fill="#C2410C">Gateway</text>
+
+    <!-- Right Upper Node: AI Proxy -->
+    <rect x="206" y="40" width="58" height="31" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="235" y="59" text-anchor="middle" class="mono" font-size="9.2" fill="#1E293B">AI Proxy</text>
+
+    <!-- Right Lower Node: MCP -->
+    <rect x="206" y="84" width="58" height="31" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="235" y="103" text-anchor="middle" class="mono" font-size="9.2" fill="#1E293B">MCP</text>
+
+    <!-- Bottom Telemetry Caption -->
+    <line x1="14" y1="127" x2="264" y2="127" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="14" y="141" class="mono" font-size="8.8" fill="#64748B">failover: ok</text>
+    <text x="96" y="141" class="mono" font-size="8.8" fill="#64748B">rotation: zero-drop</text>
+    <text x="230" y="141" class="mono" font-size="8.8" fill="#1A7F37">200 OK</text>
+  </g>
+</svg>
