@@ -1,12 +1,21 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Fusen Ning (@fusenning119)" src="./assets/banner-light.svg" width="100%" />
-  </picture>
-</p>
+### Hi, I'm Fusen Ning
 
-CS undergrad (Class of 2027), mostly writing **Java**, **API gateways**, and **distributed backend systems** — currently diving deeper into **AI Infra & Agent Engineering**.
+I mainly contribute to [**Apache ShenYu**](https://github.com/apache/shenyu), and I'm deeply interested in **AI Agents**, **open-source contribution**, and **software engineering**. Currently looking for **Backend** or **AI Agent** engineering roles.
+
+<p>
+  <a href="https://github.com/fusenning119">
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffusenning119%2Ffusenning119%2Fmain%2Fassets%2Fbadges%2Fcontributions.json" alt="Contributions" />
+  </a>
+  <a href="https://github.com/fusenning119">
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffusenning119%2Ffusenning119%2Fmain%2Fassets%2Fbadges%2Fcommits.json" alt="Commits" />
+  </a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Afusenning119">
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffusenning119%2Ffusenning119%2Fmain%2Fassets%2Fbadges%2Fprs.json" alt="Merged PRs" />
+  </a>
+  <a href="https://github.com/fusenning119">
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffusenning119%2Ffusenning119%2Fmain%2Fassets%2Fbadges%2Fstreak.json" alt="Streak" />
+  </a>
+</p>
 
 ---
 
@@ -20,18 +29,6 @@ CS undergrad (Class of 2027), mostly writing **Java**, **API gateways**, and **d
   <a href="https://github.com/apache/shenyu"><strong>Apache ShenYu</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/apache/shenyu"><code>github.com/apache/shenyu</code></a>
-</p>
-
----
-
-### Stats & Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img alt="GitHub Stats & Contributions" src="./assets/stats-light.svg" width="100%" />
-  </picture>
 </p>
 
 ---
