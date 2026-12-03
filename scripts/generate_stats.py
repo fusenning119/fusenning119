@@ -39,22 +39,13 @@ def fetch_github_stats(username: str) -> dict:
         pullRequests(states: MERGED) { totalCount }
         contributionsCollection {
           contributionYears
-          contributionCalendar {
-            weeks {
-              contributionDays {
-                date
-                contributionCount
-              }
-            }
-          }
         }
       }
     }
     """
     user = gql(base_query, {"login": username})["user"]
     merged_prs = user["pullRequests"]["totalCount"]
-    cc = user["contributionsCollection"]
-    years = sorted(cc["contributionYears"])
+    years = sorted(user["contributionsCollection"]["contributionYears"])
 
     year_query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -64,12 +55,6 @@ def fetch_github_stats(username: str) -> dict:
           restrictedContributionsCount
           contributionCalendar {
             totalContributions
-            weeks {
-              contributionDays {
-                date
-                contributionCount
-              }
-            }
           }
         }
       }
@@ -78,8 +63,6 @@ def fetch_github_stats(username: str) -> dict:
 
     all_time_contribs = 0
     all_time_commits = 0
-    day_map = {}
-
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     for y in years:
         dt_from = f"{y}-01-01T00:00:00Z"
@@ -87,36 +70,16 @@ def fetch_github_stats(username: str) -> dict:
         ydata = gql(year_query, {"login": username, "from": dt_from, "to": dt_to})["user"]["contributionsCollection"]
         all_time_contribs += ydata["contributionCalendar"]["totalContributions"]
         all_time_commits += ydata["totalCommitContributions"] + ydata["restrictedContributionsCount"]
-        for w in ydata["contributionCalendar"]["weeks"]:
-            for d in w["contributionDays"]:
-                day_map[d["date"]] = d["contributionCount"]
-
-    for w in cc["contributionCalendar"]["weeks"]:
-        for d in w["contributionDays"]:
-            day_map[d["date"]] = max(day_map.get(d["date"], 0), d["contributionCount"])
-
-    today_str = now_utc.strftime("%Y-%m-%d")
-    sorted_days = sorted((dt, cnt) for dt, cnt in day_map.items() if dt <= today_str)
-
-    current_streak = 0
-    idx = len(sorted_days) - 1
-    if idx >= 0 and sorted_days[idx][0] == today_str and sorted_days[idx][1] == 0:
-        idx -= 1
-    while idx >= 0 and sorted_days[idx][1] > 0:
-        current_streak += 1
-        idx -= 1
 
     return {
         "contributions": all_time_contribs,
         "commits": all_time_commits,
         "merged_prs": merged_prs,
-        "streak": current_streak,
     }
 
 
 def write_badges(stats: dict) -> None:
     os.makedirs(OUT_DIR, exist_ok=True)
-    streak_label = f"{stats['streak']} day" if stats["streak"] == 1 else f"{stats['streak']} days"
     badges = {
         "contributions.json": {
             "schemaVersion": 1,
@@ -145,16 +108,6 @@ def write_badges(stats: dict) -> None:
             "color": "8250df",
             "labelColor": "1f2937",
             "namedLogo": "github",
-            "logoColor": "white",
-            "style": "flat-square",
-        },
-        "streak.json": {
-            "schemaVersion": 1,
-            "label": "Streak",
-            "message": streak_label,
-            "color": "ea580c",
-            "labelColor": "1f2937",
-            "namedLogo": "githubactions",
             "logoColor": "white",
             "style": "flat-square",
         },

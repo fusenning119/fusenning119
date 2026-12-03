@@ -12,9 +12,6 @@ I mainly contribute to [**Apache ShenYu**](https://github.com/apache/shenyu), an
   <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Afusenning119">
     <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffusenning119%2Ffusenning119%2Fmain%2Fassets%2Fbadges%2Fprs.json" alt="Merged PRs" />
   </a>
-  <a href="https://github.com/fusenning119">
-    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffusenning119%2Ffusenning119%2Fmain%2Fassets%2Fbadges%2Fstreak.json" alt="Streak" />
-  </a>
 </p>
 
 ---
