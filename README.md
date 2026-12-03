@@ -22,13 +22,16 @@ CS undergrad (Class of 2027), mostly writing **Java**, **API gateways**, and **d
   <a href="https://github.com/apache/shenyu"><code>github.com/apache/shenyu</code></a>
 </p>
 
-<p>
-  <a href="https://github.com/apache/shenyu/pulls?q=is%3Apr+is%3Amerged+author%3Afusenning119">
-    <img src="https://img.shields.io/github/issues-search/apache/shenyu?query=is%3Apr+is%3Amerged+author%3Afusenning119&label=Merged%20PRs&style=flat-square&logo=github&logoColor=white&labelColor=1f2937&color=1f883d" alt="Merged PRs" />
-  </a>
-  <a href="https://github.com/apache/shenyu/commits?author=fusenning119">
-    <img src="https://img.shields.io/github/commit-activity/t/apache/shenyu?authorFilter=fusenning119&label=Commits&style=flat-square&logo=git&logoColor=white&labelColor=1f2937&color=0969da" alt="Commits" />
-  </a>
+---
+
+### Stats & Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Stats & Contributions" src="./assets/stats-light.svg" width="100%" />
+  </picture>
 </p>
 
 ---
